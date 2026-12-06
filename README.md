@@ -34,6 +34,7 @@ A list of lesser-known AI platforms, proxies, and APIs that give out generous fr
 
 ## Large Language Models (LLMs)
 
+* [AetherComputee](https://aethercomputee.com) Free OpenAI & Anthropic-compatible LLM API gateway giving 5M free tokens/day (50M/month) across **DeepSeek V4.1 Flash**, **GLM 5.3 Flash**, **MiMo 2.6 Flash**, and **GPT-6 Luna**, plus 20 free req/day on **Claude Fable 5.2** (no credit card required).
 * [OmniRush](https://omnirush.ai/console?ref=D633FH86) A desktop app and CLI providing access to models like **GPT 6 Astra**, **GPT 6 Sol**, and **GPT-5.6 Sol** without an API key. It gives a 5M token limit (15M weekly cap), and each approved project built adds 5M tokens a day for 30 days.
 * [Aerolink](https://aerolink.lat/register?ref=7KR4BGK) An API proxy that gives you $140 in free credits for Claude models (Opus 4.8, Sonnet 4.6, Haiku). It starts with a $35 signup bonus
 * [AgentRouter](https://agentrouter.org/register?aff=qwl4) An API aggregator where you can access Claude (Opus, Sonnet), DeepSeek V4, and GLM 5.1. It comes with a $175.00 starting bonus and instant access to models such as **Claude Opus 4.8**, **Claude Opus 5**, **This works based on their timing/availability**
