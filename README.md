@@ -49,6 +49,8 @@ A list of lesser-known AI platforms, proxies, and APIs that give out generous fr
 * [OpenRouter](https://openrouter.ai/) A unified model gateway offering free access to models including stealth/ox-alpha.
 * [TokenRouter](https://www.tokenrouter.com/models/) An API aggregator providing free access to models including qwen/qwen3.8-max-free.
 
+* [OpenCSG](https://opencsg.com/academy/hackathon/b71a9b25-cd68-4632-bc0b-22833e18517a?invite=v84b8CJE4j2TOlDCwRnC4Q) - Free AI model API platform — ¥30 one-time token credits (trial/signup credits, not a permanent free tier) on signup + real-name verification, ¥20 for hackathon signup, ¥20 per referral, 1 month CSGLite subscription free. No credit card required. Token credits valid 3 months. Hackathon signup closes Jan 8, 2027 18:00 (UTC+8). Users report its deepseek-v4.1-flash-1017 performs notably well — try it and compare.
+
 ## Image Generation
 
 * [Tensor.art](https://tensor.art/) A free platform for image generation and hosting models. You get 50 free generation credits every day.
